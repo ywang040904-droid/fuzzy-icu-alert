@@ -1,0 +1,77 @@
+{
+  "algorithm": "Fuzzy Logic (Mamdani, centroid defuzzification)",
+  "application": "Automated ICU patient monitoring & 3-level alerting",
+  "selected_from": [
+    "Neural Networks",
+    "Fuzzy Logic",
+    "Simulated Annealing",
+    "Genetic Algorithms",
+    "Swarm Intelligence"
+  ],
+  "cohort": {
+    "total_n": 1000,
+    "calibration_n": 300,
+    "test_n": 700,
+    "seed": 6145,
+    "note": "Synthetic simulated vital signs; NOT clinical data."
+  },
+  "calibration": {
+    "accuracy": 0.8233333333333334,
+    "t1": 0.95,
+    "t2": 1.2
+  },
+  "test_fuzzy": {
+    "accuracy": 0.9042857142857142,
+    "sensitivity": 0.9539951573849879,
+    "specificity": 0.8327526132404182,
+    "precision": 0.8914027149321267,
+    "f1": 0.9216374269005848,
+    "TP": 394,
+    "TN": 239,
+    "FP": 48,
+    "FN": 19
+  },
+  "test_crisp_baseline": {
+    "accuracy": 0.8928571428571429,
+    "sensitivity": 0.927360774818402,
+    "specificity": 0.8432055749128919,
+    "precision": 0.8948598130841121,
+    "f1": 0.910820451843044,
+    "TP": 383,
+    "TN": 242,
+    "FP": 45,
+    "FN": 30
+  },
+  "boundary_band": {
+    "n": 236,
+    "accuracy_fuzzy": 0.673728813559322,
+    "accuracy_crisp": 0.6822033898305084
+  },
+  "false_alarm_rate": {
+    "fuzzy": 0.09428571428571429,
+    "crisp": 0.09428571428571429
+  },
+  "critical_miss_rate": {
+    "fuzzy": 0.027142857142857142,
+    "crisp": 0.04285714285714286
+  },
+  "worked_example_LN05_p17": {
+    "HR_bpm": 100.0,
+    "SpO2_pct": 88.0,
+    "alert_score": 1.6489054762955337,
+    "alert_level": "Critical",
+    "rule_firing_strengths": {
+      "Low+Low": 0.0,
+      "Low+Medium": 0.0,
+      "Low+High": 0.0,
+      "Normal+Low": 0.0,
+      "Normal+Medium": 0.0,
+      "Normal+High": 0.0,
+      "High+Low": 0.5714,
+      "High+Medium": 0.0,
+      "High+High": 0.0
+    }
+  },
+  "improvement_accuracy_pp": 1.14,
+  "improvement_boundary_pp": -0.85
+}
